@@ -144,31 +144,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent">
 
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:padding="20dp">
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="HOW TO TEST"
-                android:textSize="10sp"
-                android:letterSpacing="0.15"
-                android:textColor="@color/accent"
-                android:fontFamily="sans-serif-medium" />
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="1. Copy your FCM token above\n2. Go to Firebase Console → Messaging\n3. Create a campaign → Send test message\n4. Paste your token and send!"
-                android:textSize="12sp"
-                android:lineSpacingMultiplier="1.6"
-                android:textColor="@color/text_secondary"
-                android:layout_marginTop="10dp" />
-
-        </LinearLayout>
     </androidx.cardview.widget.CardView>
 
     <!-- Footer -->

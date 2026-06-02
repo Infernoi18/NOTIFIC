@@ -6,7 +6,6 @@
     android:layout_height="match_parent"
     android:background="@color/bg_dark">
 
-    <!-- Top accent bar -->
     <View
         android:id="@+id/accentBar"
         android:layout_width="0dp"
@@ -28,7 +27,6 @@
         app:layout_constraintEnd_toEndOf="parent"
         android:layout_marginTop="56dp" />
 
-    <!-- App name -->
     <TextView
         android:id="@+id/tvAppName"
         android:layout_width="wrap_content"
@@ -58,7 +56,6 @@
         app:layout_constraintEnd_toEndOf="parent"
         android:layout_marginTop="6dp" />
 
-    <!-- Divider -->
     <View
         android:id="@+id/divider"
         android:layout_width="40dp"
@@ -69,7 +66,6 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 
-    <!-- Token card -->
     <androidx.cardview.widget.CardView
         android:id="@+id/cardToken"
         android:layout_width="0dp"
@@ -113,7 +109,6 @@
         </LinearLayout>
     </androidx.cardview.widget.CardView>
 
-    <!-- Copy Token button -->
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnCopyToken"
         android:layout_width="0dp"
@@ -130,7 +125,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 
-    <!-- Info card -->
+
     <androidx.cardview.widget.CardView
         android:id="@+id/cardInfo"
         android:layout_width="0dp"
@@ -147,7 +142,6 @@
 
     </androidx.cardview.widget.CardView>
 
-    <!-- Footer -->
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"

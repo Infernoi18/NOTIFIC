@@ -17,7 +17,6 @@ class MyFirebaseMessagingService : FirebaseMessagingService() {
         const val CHANNEL_NAME = "Notific Alerts"
     }
 
-    // Called when app is in FOREGROUND and a message arrives
     override fun onMessageReceived(remoteMessage: RemoteMessage) {
         super.onMessageReceived(remoteMessage)
 
@@ -27,7 +26,7 @@ class MyFirebaseMessagingService : FirebaseMessagingService() {
         showNotification(title, body)
     }
 
-    // Called whenever FCM rotates the token
+
     override fun onNewToken(token: String) {
         super.onNewToken(token)
         android.util.Log.d("Notific_FCM", "New token: $token")
@@ -38,7 +37,7 @@ class MyFirebaseMessagingService : FirebaseMessagingService() {
         val notificationManager =
             getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
 
-        // Create channel (required for Android 8+)
+
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             val channel = NotificationChannel(
                 CHANNEL_ID,

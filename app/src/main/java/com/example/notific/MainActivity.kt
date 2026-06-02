@@ -49,7 +49,6 @@ class MainActivity : AppCompatActivity() {
             if (task.isSuccessful) {
                 val token = task.result
                 binding.tvToken.text = token
-                // Also logs to Logcat for easy copy
                 android.util.Log.d("Notific_FCM", "FCM Token: $token")
             } else {
                 binding.tvToken.text = "Failed to get token"
